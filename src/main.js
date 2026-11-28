@@ -152,7 +152,18 @@ function catalogue() {
         <div class="book-copy">
           <h2 id="supervillained-title" class="project-title">SUPERVILLAINED</h2>
           <p class="project-logline">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up knighted not to be bullied again... hes's been SUPERVILLAINED</p>
-          <img class="project-media supervillained-art" src="/assets/supervillained-zampano.gif" alt="Animated illustration of Zampano, the Maltese dog" loading="lazy" decoding="async">
+          <img class="project-media supervillained-art" src="/assets/supervillained-zampano-4.gif" alt="Animated illustration of Zampano, the Maltese dog" loading="lazy" decoding="async">
+        </div>
+      </article>
+      <article class="book project-only immeasurable-skies" aria-labelledby="immeasurable-skies-title">
+        <div class="book-copy">
+          <h2 id="immeasurable-skies-title" class="project-title">IMMEASURABLE SKIES</h2>
+          <p class="project-logline">A 3 volumes space opera.</p>
+          <div class="skies-volumes" role="group" aria-label="Immeasurable Skies volumes I, II and III">
+            <img src="/assets/immeasurable-skies-i.png" alt="Immeasurable Skies, volume I" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-ii.png" alt="Immeasurable Skies, volume II" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-iii.png" alt="Immeasurable Skies, volume III" loading="lazy" decoding="async">
+          </div>
         </div>
       </article>
     </section>

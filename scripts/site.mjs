@@ -16,7 +16,10 @@ const runtimeAssets = [
   'supervoid-background.mp4',
   'elsewhere-neon-green-fuchsia.webp',
   'qdmt-time-machine-blueprint.png',
-  'supervillained-zampano.gif',
+  'supervillained-zampano-4.gif',
+  'immeasurable-skies-i.png',
+  'immeasurable-skies-ii.png',
+  'immeasurable-skies-iii.png',
 ];
 const contentTypes = {
   '.html': 'text/html; charset=utf-8',
