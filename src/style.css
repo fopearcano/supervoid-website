@@ -199,12 +199,20 @@ button { color: inherit; }
 }
 
 .signup h2 {
-  margin: 0 0 16px;
+  margin: 0 0 7px;
   color: var(--signal);
   text-transform: uppercase;
   letter-spacing: .2em;
   font: 500 clamp(15px, 1.85vw, 19px)/1.2 "Cormorant Garamond", Garamond, Georgia, serif;
   text-shadow: 0 0 10px rgba(125, 255, 156, .72), 0 0 28px rgba(125, 255, 156, .35);
+}
+.transmissions-note {
+  max-width: 49ch;
+  margin: 0 auto 15px;
+  color: rgba(255, 255, 255, .88);
+  letter-spacing: .08em;
+  font: italic 400 clamp(13px, 1.2vw, 14px)/1.35 "Cormorant Garamond", Garamond, Georgia, serif;
+  font-variant-caps: all-small-caps;
 }
 .signup form {
   display: flex;
@@ -324,9 +332,19 @@ button { color: inherit; }
 }
 .home .site-footer { margin: 0; padding: 0 clamp(24px, 4.6vw, 70px) 25px; }
 .brand-mark {
+  position: relative;
   display: block;
   width: 108px;
   height: auto;
+}
+.brand-tm {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(70%, -20%);
+  color: var(--white);
+  letter-spacing: .04em;
+  font: 500 8px/1 "Cormorant Garamond", Garamond, Georgia, serif;
 }
 .brand-logo {
   display: block;
@@ -644,6 +662,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--signal); outlin
   .site-footer { padding: 44px 22px 22px; }
   .home .site-footer { padding: 0 22px 22px; }
   .brand-mark { width: 86px; height: auto; }
+  .brand-tm { font-size: 7px; }
   .footer { gap: 10px; }
   .footer, .labs-link, .atlas-link { font-size: 10px; }
   .footer i { width: 17px; }

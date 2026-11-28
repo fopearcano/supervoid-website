@@ -10,6 +10,7 @@ const footer = (includeLabs = false) => `
   <div class="site-footer">
     <div class="brand-mark has-uploaded-logo">
       <img class="brand-logo" src="/assets/supervoid-logo-bw-2-transparent.png" alt="Supervoid Editions logo">
+      <span class="brand-tm" aria-hidden="true">TM</span>
     </div>
     <footer class="footer">
       <a href="/about" data-panel="about">About</a><i aria-hidden="true"></i><a href="/privacy" data-panel="privacy">Privacy</a>
@@ -85,6 +86,7 @@ function home() {
     <div class="transmissions-block">
       <section class="signup" aria-labelledby="signup-title">
         <h2 id="signup-title">Transmissions</h2>
+        <p class="transmissions-note">First publication is taking shape. Its release date will be shared soon... as soon as an artist wakes up from his/her dream... stay tuned!</p>
         <form id="newsletter-form"${newsletterEndpoint ? ` action="${newsletterEndpoint}" method="post"` : ' aria-label="Newsletter signup currently unavailable"'}>
           <label class="sr-only" for="email">Your email address</label>
           <input id="email" type="email" name="email" placeholder="your email here, please" required autocomplete="email"${formDisabled}>
@@ -141,8 +143,7 @@ function catalogue() {
           <small>ANALGESIC FOR FUTURE TIMES</small>
         </div>
         <div class="book-copy">
-          <p class="description">First publication is taking shape. Its release date will be shared soon... as soon as an artist wakes up from his/her dream... stay tuned!</p>
-          <p class="project-logline">In an ucronian Paris, 2 venetian cousins finds out how to time travel with a bathtube</p>
+          <p class="project-logline">In an ucronian Paris, while trying to solve a mysterious homicide, two venetian cousins find out how to time travel with a bathtube.</p>
           <img class="project-media qdmt-blueprint" src="/assets/qdmt-time-machine-blueprint.png" alt="Handwritten blueprint of the bathtub time machine" loading="lazy" decoding="async">
           <p class="project-status">SOON BOOKCROSSING...</p>
         </div>
@@ -150,7 +151,7 @@ function catalogue() {
       <article class="book project-only supervillained" aria-labelledby="supervillained-title">
         <div class="book-copy">
           <h2 id="supervillained-title" class="project-title">SUPERVILLAINED</h2>
-          <p class="project-logline">A crazy and bullied maltese dog dreams of crusades and come back knighted, or I would say... SUPERVILLAINED</p>
+          <p class="project-logline">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up knighted not to be bullied again... hes's been SUPERVILLAINED</p>
           <img class="project-media supervillained-art" src="/assets/supervillained-zampano.gif" alt="Animated illustration of Zampano, the Maltese dog" loading="lazy" decoding="async">
         </div>
       </article>
