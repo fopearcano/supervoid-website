@@ -131,18 +131,19 @@ function catalogue() {
       <div class="rule" aria-hidden="true"></div>
     </section>
     <section class="books" aria-label="Forthcoming publications">
-      <article class="book featured" aria-labelledby="book-title">
+      <article class="book featured" aria-labelledby="qdmt-title">
         <div class="cover">
           <span>Supervoid / Editions</span>
           <div class="cover-halo" aria-hidden="true"></div>
-          <h2 id="book-title" class="cover-title" aria-label="QDMT, Quella Dannatissima Macchina del Tempo, or That Bloody Time Machine">
+          <div class="cover-title" role="img" aria-label="QDMT, Quella Dannatissima Macchina del Tempo, or That Bloody Time Machine">
             <span class="cover-title-italian" lang="it"><span class="cover-title-abbr">QDMT</span><span class="cover-title-long">Quella Dannatissima<br>Macchina del Tempo</span></span>
             <span class="cover-title-or">or</span>
             <span class="cover-title-english" lang="en">That Bloody<br>Time Machine</span>
-          </h2>
+          </div>
           <small>ANALGESIC FOR FUTURE TIMES</small>
         </div>
         <div class="book-copy">
+          <h2 id="qdmt-title" class="project-title">QDMT</h2>
           <p class="project-logline">In an ucronian Paris, while trying to solve a mysterious homicide, two venetian cousins find out how to time travel with a bathtube.</p>
           <img class="project-media qdmt-blueprint" src="/assets/qdmt-time-machine-blueprint.png" alt="Handwritten blueprint of the bathtub time machine" loading="lazy" decoding="async">
           <p class="project-status">SOON BOOKCROSSING...</p>

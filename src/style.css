@@ -575,6 +575,7 @@ button { color: inherit; }
   letter-spacing: .12em;
   font: 500 clamp(31px, 4.8vw, 53px)/1 "Cormorant Garamond", Garamond, Georgia, serif;
 }
+.featured .project-title,
 .project-only .project-title { margin-top: 0; }
 .supervillained-art {
   width: clamp(210px, 32vw, 380px);
@@ -653,6 +654,24 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--signal); outlin
 
 @media (min-width: 701px) {
   .home { --gap-min: clamp(130px, 16svh, 175px); }
+  .supervillained .book-copy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(210px, 38%);
+    column-gap: clamp(32px, 6vw, 72px);
+    align-items: start;
+  }
+  .supervillained .project-title { grid-column: 1 / -1; }
+  .supervillained .project-logline {
+    grid-column: 1;
+    grid-row: 2;
+    min-width: 0;
+  }
+  .supervillained-art {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    margin: clamp(27px, 3.2vw, 38px) 0 0;
+  }
 }
 
 @media (max-width: 700px) {
