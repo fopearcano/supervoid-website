@@ -16,7 +16,7 @@ const footer = (includeLabs = false) => `
       <a href="/about" data-panel="about">About</a><i aria-hidden="true"></i><a href="/privacy" data-panel="privacy">Privacy</a>
     </footer>
     ${includeLabs ? `
-      <a class="labs-link" href="https://github.com/distantmindslab" target="_blank" rel="noopener noreferrer">Distant Minds Lab</a>
+      <a class="labs-link" href="https://distantmindslab.github.io/dml/" target="_blank" rel="noopener noreferrer">Distant Minds Lab</a>
       <a class="atlas-link" href="/scifi-atlas/">ATLAS OF IMAGINED FUTURES</a>` : ''}
   </div>`;
 
@@ -70,7 +70,7 @@ function home() {
       </button>
       <nav id="void-menu-links" class="void-menu-panel" aria-label="Site navigation" hidden>
         <a href="/elsewhere/">Elsewhere</a>
-        <a href="https://github.com/distantmindslab" target="_blank" rel="noopener noreferrer">LAB</a>
+        <a href="https://distantmindslab.github.io/dml/" target="_blank" rel="noopener noreferrer">LAB</a>
         <a href="/scifi-atlas/">ATLAS</a>
         <a href="mailto:supervoid.editions@gmail.com">Contact</a>
       </nav>
