@@ -151,8 +151,10 @@ function catalogue() {
       </article>
       <article class="book project-only supervillained" aria-labelledby="supervillained-title">
         <div class="book-copy">
-          <h2 id="supervillained-title" class="project-title">SUPERVILLAINED</h2>
-          <p class="project-logline">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up knighted not to be bullied again... hes's been SUPERVILLAINED</p>
+          <h2 id="supervillained-title" class="project-title"><a class="project-title-link" href="https://distantmindslab.github.io/supervillained-crusader/" target="_blank" rel="noopener noreferrer">SUPERVILLAINED</a></h2>
+          <p class="project-logline">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up knighted not to be bullied again... hes's been SUPERVILLAINED
+            <a class="project-link" href="https://distantmindslab.github.io/supervillained-crusader/" target="_blank" rel="noopener noreferrer">GO GETTING SUPERVILAINED...</a>
+          </p>
           <img class="project-media supervillained-art" src="/assets/supervillained-zampano-4.gif" alt="Animated illustration of Zampano, the Maltese dog" loading="lazy" decoding="async">
         </div>
       </article>
