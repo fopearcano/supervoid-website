@@ -16,7 +16,7 @@ const footer = (includeLabs = false) => `
       <a href="/about" data-panel="about">About</a><i aria-hidden="true"></i><a href="/privacy" data-panel="privacy">Privacy</a>
     </footer>
     ${includeLabs ? `
-      <a class="labs-link" href="https://distantmindslab.github.io/dml/" target="_blank" rel="noopener noreferrer">Distant Minds Lab</a>
+      <a class="labs-link" href="https://distantmindslab.github.io/dml/" target="_blank" rel="noopener noreferrer">DISTANT MINDS LAB / SUPERVOID.CODE</a>
       <a class="atlas-link" href="/scifi-atlas/">ATLAS OF IMAGINED FUTURES</a>` : ''}
   </div>`;
 
@@ -70,7 +70,7 @@ function home() {
       </button>
       <nav id="void-menu-links" class="void-menu-panel" aria-label="Site navigation" hidden>
         <a href="/elsewhere/">Elsewhere</a>
-        <a href="https://distantmindslab.github.io/dml/" target="_blank" rel="noopener noreferrer">LAB</a>
+        <a href="https://distantmindslab.github.io/dml/" target="_blank" rel="noopener noreferrer">DML</a>
         <a href="/scifi-atlas/">ATLAS</a>
         <a href="mailto:supervoid.editions@gmail.com">Contact</a>
       </nav>
@@ -161,9 +161,9 @@ function catalogue() {
           <h2 id="immeasurable-skies-title" class="project-title">IMMEASURABLE SKIES</h2>
           <p class="project-logline">A 3 volumes space opera.</p>
           <div class="skies-volumes" role="group" aria-label="Immeasurable Skies volumes I, II and III">
-            <img src="/assets/immeasurable-skies-i.png?v=2" alt="Immeasurable Skies, volume I: Psyké" loading="lazy" decoding="async">
-            <img src="/assets/immeasurable-skies-ii.png?v=2" alt="Immeasurable Skies, volume II: Tekné" loading="lazy" decoding="async">
-            <img src="/assets/immeasurable-skies-iii.png?v=2" alt="Immeasurable Skies, volume III: Anánke" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-i.png?v=3" alt="Immeasurable Skies, volume I: Psyké" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-ii.png?v=3" alt="Immeasurable Skies, volume II: Tekné" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-iii.png?v=3" alt="Immeasurable Skies, volume III: Anánke" loading="lazy" decoding="async">
           </div>
         </div>
       </article>
