@@ -163,9 +163,9 @@ function catalogue() {
           <h2 id="immeasurable-skies-title" class="project-title">IMMEASURABLE SKIES</h2>
           <p class="project-logline">A 3 volumes space opera.</p>
           <div class="skies-volumes" role="group" aria-label="Immeasurable Skies volumes I, II and III">
-            <img src="/assets/immeasurable-skies-i.png?v=3" alt="Immeasurable Skies, volume I: Psyké" loading="lazy" decoding="async">
-            <img src="/assets/immeasurable-skies-ii.png?v=3" alt="Immeasurable Skies, volume II: Tekné" loading="lazy" decoding="async">
-            <img src="/assets/immeasurable-skies-iii.png?v=3" alt="Immeasurable Skies, volume III: Anánke" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-i.png?v=4" alt="Immeasurable Skies, volume I: Psyké" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-ii.png?v=4" alt="Immeasurable Skies, volume II: Tekné" loading="lazy" decoding="async">
+            <img src="/assets/immeasurable-skies-iii.png?v=4" alt="Immeasurable Skies, volume III: Anánke" loading="lazy" decoding="async">
           </div>
         </div>
       </article>
