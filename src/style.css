@@ -8,6 +8,7 @@
   --muted: #fff;
   --line: rgba(160, 255, 184, .58);
   --signal: #7dff9c;
+  --fuchsia: #ff2bd6;
   font-family: "Cormorant Garamond", Garamond, Georgia, serif;
   color: var(--white);
   background: var(--black);
@@ -438,9 +439,11 @@ button { color: inherit; }
 }
 .catalogue-heading {
   margin: 0 0 23px;
+  color: var(--signal);
   text-transform: uppercase;
-  letter-spacing: .21em;
-  font: 500 13px/1.3 "Cormorant Garamond", Garamond, Georgia, serif;
+  letter-spacing: .16em;
+  text-shadow: 0 0 12px rgba(125, 255, 156, .48);
+  font: 500 clamp(24px, 2.8vw, 28px)/1.15 "Cormorant Garamond", Garamond, Georgia, serif;
 }
 .rule { height: 1px; background: var(--signal); box-shadow: 0 0 12px rgba(125, 255, 156, .65); }
 .books {
@@ -574,6 +577,14 @@ button { color: inherit; }
   text-transform: uppercase;
   letter-spacing: .12em;
   font: 500 clamp(31px, 4.8vw, 53px)/1 "Cormorant Garamond", Garamond, Georgia, serif;
+}
+.project-tag {
+  display: block;
+  margin-bottom: clamp(11px, 1.5vw, 16px);
+  color: var(--fuchsia);
+  letter-spacing: .2em;
+  text-shadow: 0 0 10px rgba(255, 43, 214, .48);
+  font: 500 clamp(14px, 1.6vw, 17px)/1.2 "Cormorant Garamond", Garamond, Georgia, serif;
 }
 .project-link {
   display: block;

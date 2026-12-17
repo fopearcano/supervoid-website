@@ -127,7 +127,7 @@ function catalogue() {
   return `<main class="catalogue-page">
     ${topbar()}
     <section class="catalogue-intro" aria-labelledby="catalogue-title">
-      <h1 id="catalogue-title" class="catalogue-heading">FORTHCOMING</h1>
+      <h1 id="catalogue-title" class="catalogue-heading">READING HARM HONEST MEN</h1>
       <div class="rule" aria-hidden="true"></div>
     </section>
     <section class="books" aria-label="Forthcoming publications">
@@ -143,7 +143,7 @@ function catalogue() {
           <small>ANALGESIC FOR FUTURE TIMES</small>
         </div>
         <div class="book-copy">
-          <h2 id="qdmt-title" class="project-title">QDMT</h2>
+          <h2 id="qdmt-title" class="project-title"><span class="project-tag">FORTHCOMING</span>QDMT</h2>
           <p class="project-logline">In an ucronian Paris, while trying to solve a mysterious homicide, two venetian cousins find out how to time travel with a bathtube.</p>
           <img class="project-media qdmt-blueprint" src="/assets/qdmt-time-machine-blueprint.png" alt="Handwritten blueprint of the bathtub time machine" loading="lazy" decoding="async">
           <p class="project-status">SOON BOOKCROSSING...</p>
@@ -151,7 +151,7 @@ function catalogue() {
       </article>
       <article class="book project-only supervillained" aria-labelledby="supervillained-title">
         <div class="book-copy">
-          <h2 id="supervillained-title" class="project-title"><a class="project-title-link" href="https://distantmindslab.github.io/supervillained-crusader/" target="_blank" rel="noopener noreferrer">SUPERVILLAINED</a></h2>
+          <h2 id="supervillained-title" class="project-title"><span class="project-tag">FORTHCOMING</span><a class="project-title-link" href="https://distantmindslab.github.io/supervillained-crusader/" target="_blank" rel="noopener noreferrer">SUPERVILLAINED</a></h2>
           <p class="project-logline">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up knighted not to be bullied again... hes's been SUPERVILLAINED
             <a class="project-link" href="https://distantmindslab.github.io/supervillained-crusader/" target="_blank" rel="noopener noreferrer">GO GETTING SUPERVILAINED...</a>
           </p>
@@ -160,7 +160,7 @@ function catalogue() {
       </article>
       <article class="book project-only immeasurable-skies" aria-labelledby="immeasurable-skies-title">
         <div class="book-copy">
-          <h2 id="immeasurable-skies-title" class="project-title">IMMEASURABLE SKIES</h2>
+          <h2 id="immeasurable-skies-title" class="project-title"><span class="project-tag">FORTHCOMING</span>IMMEASURABLE SKIES</h2>
           <p class="project-logline">A 3 volumes space opera.</p>
           <div class="skies-volumes" role="group" aria-label="Immeasurable Skies volumes I, II and III">
             <img src="/assets/immeasurable-skies-i.png?v=4" alt="Immeasurable Skies, volume I: Psyké" loading="lazy" decoding="async">
