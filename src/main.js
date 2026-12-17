@@ -127,7 +127,7 @@ function catalogue() {
   return `<main class="catalogue-page">
     ${topbar()}
     <section class="catalogue-intro" aria-labelledby="catalogue-title">
-      <h1 id="catalogue-title" class="catalogue-heading">READING HARM HONEST MEN</h1>
+      <h1 id="catalogue-title" class="catalogue-heading">READING HARMS HONEST MEN</h1>
       <div class="rule" aria-hidden="true"></div>
     </section>
     <section class="books" aria-label="Forthcoming publications">
